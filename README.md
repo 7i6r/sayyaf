@@ -6,3 +6,4 @@ Sayyaf — تحكم بجهازك بالصوت والكتابة
 <img width="955" height="641" alt="image" src="https://github.com/user-attachments/assets/77c3171f-b77c-4b3a-871a-30b71e871e8d" />
 <img width="985" height="651" alt="image" src="https://github.com/user-attachments/assets/cd83f554-d367-45e2-bd52-4205e3264792" />
 <img width="771" height="240" alt="image" src="https://github.com/user-attachments/assets/36c15167-d52e-491c-8e62-80b06e46467d" />
+https://www.tiktok.com/@mfo484
